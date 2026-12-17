@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="forecast-desk">
+      <header class="masthead">
+        <p class="kicker">Harbor Atlas</p>
+        <h1>City Forecast</h1>
+        <p class="lede">Pick a city and pull the latest conditions.</p>
+      </header>
+
+      <form class="city-bar" onsubmit="return false;">
+        <label for="city-select">Weather for</label>
+        <select id="city-select">
+          <option value=""></option>
+          <option value="new york">New York</option>
+          <option value="los angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+        <button id="get-weather-btn" type="button">Get Weather</button>
+      </form>
+
+      <section class="weather-card" aria-live="polite">
+        <div class="place">
+          <p id="location">Choose a city</p>
+          <p id="weather-main"></p>
+        </div>
+
+        <div class="hero-reading">
+          <img id="weather-icon" alt="Weather icon" />
+          <p id="main-temperature"></p>
+        </div>
+
+        <ul class="stats">
+          <li>
+            <span>Feels like</span>
+            <strong id="feels-like"></strong>
+          </li>
+          <li>
+            <span>Humidity</span>
+            <strong id="humidity"></strong>
+          </li>
+          <li>
+            <span>Wind</span>
+            <strong id="wind"></strong>
+          </li>
+          <li>
+            <span>Gusts</span>
+            <strong id="wind-gust"></strong>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1d2433;
+  background:
+    radial-gradient(circle at 12% 18%, #f4d7b5 0%, transparent 36%),
+    radial-gradient(circle at 90% 80%, #9ec9c4 0%, transparent 42%),
+    #e8ddd0;
+}
+
+.forecast-desk {
+  width: min(92vw, 480px);
+}
+
+.masthead {
+  margin-bottom: 18px;
+}
+
+.kicker {
+  margin: 0 0 6px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.72rem;
+  color: #8a4b32;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 500;
+}
+
+.lede {
+  margin: 8px 0 0;
+  color: #5c6578;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.city-bar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 14px;
+  border-radius: 18px;
+  background: #f7f1e8;
+  border: 1px solid #d9cbb8;
+}
+
+.city-bar label {
+  grid-column: 1 / -1;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6a7386;
+}
+
+#city-select,
+#get-weather-btn {
+  height: 44px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+#city-select {
+  border: 1px solid #cbbba6;
+  padding: 0 12px;
+  background: #fffdf8;
+  color: inherit;
+}
+
+#get-weather-btn {
+  border: 0;
+  padding: 0 16px;
+  cursor: pointer;
+  background: #c45c3e;
+  color: #fffaf4;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 600;
+}
+
+#get-weather-btn:hover {
+  background: #a94b31;
+}
+
+.weather-card {
+  padding: 22px;
+  border-radius: 24px;
+  background: #fffaf3;
+  border: 1px solid #d9cbb8;
+  box-shadow: 0 18px 40px rgba(74, 52, 32, 0.12);
+}
+
+.place {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+#location {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+#weather-main {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #6a7386;
+}
+
+.hero-reading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+
+#weather-icon {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+#main-temperature {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: -0.03em;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #f3ebe0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.stats span {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6a7386;
+}
+
+.stats strong {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
